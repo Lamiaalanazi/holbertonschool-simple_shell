@@ -28,7 +28,7 @@ int main(int ac, char **av)
 		sh.args = split_line(sh.line);
 		if (sh.args == NULL)
 			continue;
-		if (sh.args[0] != NULL && !run_builtin(&sh))
+		if (sh.args[0] != NULL)
 			run_command(&sh);
 		free(sh.args);
 		sh.args = NULL;
